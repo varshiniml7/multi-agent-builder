@@ -1,0 +1,42 @@
+{
+    "version": "0.2.0",
+    "inputs": [
+        {
+            "id": "requirement",
+            "type": "promptString",
+            "description": "What do you want the agent team to do?",
+            "default": "Research the current price of Bitcoin, calculate the cost of buying 0.5 BTC plus a 1.5% exchange fee, and write an investment summary to btc_investment.md"
+        }
+    ],
+    "configurations": [
+        {
+            "name": "Run: CLI (custom prompt)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "src.cli",
+            "args": ["${input:requirement}"],
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Run: Tool-using agents example",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "examples.tool_using_agents_example",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Run: Streamlit web UI",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "streamlit",
+            "args": ["run", "app.py"],
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

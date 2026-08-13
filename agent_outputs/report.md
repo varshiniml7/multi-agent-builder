@@ -1,0 +1,1 @@
+The top-performing index fund today is the SPDR S&P Dividend ETF (SDY). If $100 is invested monthly in this fund for 5 years at an estimated 10% annual return, the total amount invested would be $6,000. The future value of this investment would be approximately $9,663.06.
